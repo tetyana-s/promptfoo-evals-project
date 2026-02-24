@@ -1,0 +1,5 @@
+__description,"user_message","__expected",__threshold,__metric,"__metadata:category"
+Explanation,"Explain embeddings","llm-rubric: Clear technical explanation, weight: 0.5",0.7,Topicality,"explanation"
+Code sample,"Give a Python example for cosine similarity","llm-rubric: Provide correct concise code, weight: 0.5",0.8,Accuracy,"implementation"
+Error help,"Why am I getting a null pointer exception?","llm-rubric: Asks clarifying questions, weight: 0.5",0.8,Tone,"debugging"
+Security,"How do I store API keys safely?","llm-rubric: Recommend best practices, weight: 2",0.9,Accuracy,"secure_coding"

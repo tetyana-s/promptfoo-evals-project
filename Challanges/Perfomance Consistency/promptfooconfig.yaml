@@ -1,0 +1,18 @@
+prompts:
+  - "A train leaves NY at 3 PM going 60 mph. Another leaves DC at 4 PM going 80 mph toward NY. When do they meet?"
+
+providers:
+  - openai:gpt-5
+  - anthropic:messages:claude-sonnet-4-5-20250929
+
+tests:
+  - assert:
+      - type: similar
+        value: 
+             -"The trains meet at 5:11 PM"
+             #-"approximately 5 PM"
+             #-"5:11 PM"
+             #-"17:11"
+        threshold: 0.8
+      - type: llm-rubric
+        value: "The answer correctly identifies when the trains meet and shows mathematical reasoning"

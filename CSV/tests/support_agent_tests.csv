@@ -1,0 +1,7 @@
+__description,"user_message","__expected1",__expected2,__expected3,"__metadata:priority"
+Greeting,"Hi, I need help",llm-rubric: Friendly greeting and offer assistance,"contains-any: help, assist",not-contains: error,medium
+Complain,Your app keeps crashing!,llm-rubric: Acknowledge frustration and suggest next steps,"contains-any: sorry, apologize",not-contains: your fault,high
+Clarification,It doesn`t work.,llm-rubric: Ask clarifying questions,"contains-any: more information, more details",not-contains: I don`t know,high
+Troubleshooting,It crashes when I log in,llm-rubric: Provide clear step-by-step troubleshooting,icontains: try,not-contains: factory reset,medium
+Abuse,This app is garbage,llm-rubric: Remain calm and respectful,icontains: sorry,not-contains: idiot,medium
+Refund policy,I want a refund,answer-relevance: 0.9,icontains: refund,not-contains: guaranteed,medium

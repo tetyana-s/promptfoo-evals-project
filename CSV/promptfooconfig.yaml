@@ -1,0 +1,20 @@
+description: "CSV - conversational agent Tests"
+
+prompts:
+  - file://prompts/prompt.txt
+
+providers:
+  - id: openai:gpt-4o-mini
+  - id: anthropic:messages:claude-sonnet-4-5-20250929
+  - id: openai:chat:llama-3.2-3b-instruct                               
+    config:
+      apiBaseUrl: http://localhost:1234/v1          
+      apiKey: lmstudio                              
+      model: llama-3.2-3b-instruct                 
+      temperature: 0.7
+      max_tokens: 300
+
+tests: 
+ #- threshold: 0.7
+ - file://tests/dev_assistant_tests.csv
+ - file://tests/support_agent_tests.csv

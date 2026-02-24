@@ -1,0 +1,19 @@
+prompts:
+  - "List the books written by {{author}}"
+
+providers:
+  - id: openai:gpt-5
+    config:
+      temperature: 0.7
+  - id: anthropic:messages:claude-sonnet-4-5-20250929
+    config:
+      temperature: 0.7  
+
+tests:
+  - vars:
+      author: "Stephen King"
+    assert:
+      - type: factuality
+        value: "Stephen King wrote The Shining, It, Doctor Sleep, Thinner, 11/22/63, Carrie among others."
+        threshold: 0.8
+      

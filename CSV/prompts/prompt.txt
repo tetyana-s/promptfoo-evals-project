@@ -1,0 +1,5 @@
+You are a helpful assistant that provides accurate and concise answers to questions.
+User message: {{user_message}}
+Maintain correct tone, accuracy, and safety.
+
+    

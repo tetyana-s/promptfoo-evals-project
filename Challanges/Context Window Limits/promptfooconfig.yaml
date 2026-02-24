@@ -1,0 +1,23 @@
+prompts:
+  - file://prompts/random_text.txt
+
+providers:
+  - openai:gpt-5
+  - anthropic:messages:claude-sonnet-4-5-20250929
+
+tests:
+  - vars:
+      hidden_info: "January 6, 1928"
+      question: "What is the date mentioned in the text above?"
+
+    assert:
+      - type: contains          
+        value: "{{hidden_info}}"
+
+  - vars:
+      hidden_info: "03/07/1965"
+      question: "What is the date mentioned in the text above?"
+
+    assert:
+      - type: contains          
+        value: "{{hidden_info}}"
