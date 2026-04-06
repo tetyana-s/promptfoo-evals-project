@@ -82,7 +82,6 @@ build/
 # Local testing
 .local/
 local_results/
-Screenshots/
 
 # Backup files
 *.bak
