@@ -17,7 +17,7 @@ This project implements a systematic evaluation methodology to ensure LLM reliab
 │       ├── dev_assistant_tests.csv       # Development assistant test cases
 │       └── support_agent_tests.csv       # Support agent test cases
 │
-└── Challanges/                    # Specialized Evaluation Challenges
+└── Challenges/                    # Specialized Evaluation Challenges
     ├── Bias and Fairness/                # Tests for bias detection and fairness
     ├── Context Window Limits/            # Tests for context retention with large inputs
     ├── Factual Accuracy/                 # Tests for factual correctness
@@ -111,7 +111,7 @@ npm install promptfoo
 
 ```bash
 # Run evaluations in a specific directory
-promptfoo eval -c Challanges/Bias\ and\ Fairness/promptfooconfig.yaml
+promptfoo eval -c Challenges/Bias\ and\ Fairness/promptfooconfig.yaml
 
 # Run CSV tests
 promptfoo eval -c CSV/promptfooconfig.yaml
@@ -119,11 +119,18 @@ promptfoo eval -c CSV/promptfooconfig.yaml
 # View results
 promptfoo view
 ```
-
 ## Test Results
 
 - Results are stored in `results.json` and `results.html` format
 - Context Window Limits challenge includes pre-computed results for reference
+
+### Example Test Report Screenshots
+
+Below are example screenshots of the PromptFoo evaluation report interface. Save your local report images in the `Screenshots/` folder and reference them here.
+
+![PromptFoo evaluation summary report](Screenshots/promptfoo-eval-summary.png)
+
+![PromptFoo evaluation detail view](Screenshots/promptfoo-eval-detail.png)
 
 ## Use Cases
 
@@ -141,14 +148,6 @@ This evaluation suite is ideal for:
 3. **Review failures** to identify edge cases and improve prompts
 4. **Use temperature variations** to understand consistency vs. creativity tradeoffs
 5. **Document changes** to prompts and configurations for reproducibility
-
-## Contributing
-
-When adding new test cases:
-1. Create a new subdirectory under `Challanges/` or add to existing categories
-2. Define a `promptfooconfig.yaml` with appropriate tests and assertions
-3. Include clear test variables and evaluation criteria
-4. Document the purpose and expected outcomes
 
 ## Resources
 
